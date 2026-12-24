@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githack.com/CastleJun/zcre-cimd-probe/main/client.json",
+  "client_id": "https://castlejun.github.io/zcre-cimd-probe/client.json",
   "client_name": "Dropshot Local Probe",
   "client_uri": "https://aistudio.dropshot.io",
   "redirect_uris": [
