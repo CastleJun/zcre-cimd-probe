@@ -1,0 +1,16 @@
+{
+  "client_id": "https://raw.githack.com/CastleJun/zcre-cimd-probe/main/client.json",
+  "client_name": "Dropshot Local Probe",
+  "client_uri": "https://aistudio.dropshot.io",
+  "redirect_uris": [
+    "http://localhost:9999/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
